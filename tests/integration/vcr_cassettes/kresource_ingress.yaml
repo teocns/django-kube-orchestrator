@@ -1,0 +1,42 @@
+interactions:
+- request:
+    body: '{"kind": "Ingress", "metadata": {"name": "integration-test-nginx-ingress",
+      "namespace": "integration-tests-kresource-creation"}, "spec": {"rules": [{"host":
+      "integration-test-nginx-ingress", "http": {"paths": [{"path": "/", "pathType":
+      "Prefix", "backend": {"service": {"name": "integration-test-nginx-svc", "port":
+      {"number": 80}}}}]}}]}}'
+    headers:
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+      User-Agent:
+      - OpenAPI-Generator/25.3.0/python
+      authorization:
+      - Bearer 5b85323e875789c07df531b7c6ec9094d2bc504d28cbf8292c65c4353c2cdfb57b4463f14c75dcbd691e67e5684b2c2318a60191b34d3623b08106fc4f3b3f47
+    method: POST
+    uri: https://cobrowser-aks-354ec493.hcp.eastus.azmk8s.io/apis/networking.k8s.io/v1/namespaces/integration-tests-kresource-creation/ingresses
+  response:
+    body:
+      string: '{"kind":"Ingress","apiVersion":"networking.k8s.io/v1","metadata":{"name":"integration-test-nginx-ingress","namespace":"integration-tests-kresource-creation","uid":"ea9cf7d2-81ee-4df0-b06c-16198c708f76","resourceVersion":"1149147","generation":1,"creationTimestamp":"2022-12-16T22:54:49Z","managedFields":[{"manager":"OpenAPI-Generator","operation":"Update","apiVersion":"networking.k8s.io/v1","time":"2022-12-16T22:54:49Z","fieldsType":"FieldsV1","fieldsV1":{"f:spec":{"f:rules":{}}}}]},"spec":{"rules":[{"host":"integration-test-nginx-ingress","http":{"paths":[{"path":"/","pathType":"Prefix","backend":{"service":{"name":"integration-test-nginx-svc","port":{"number":80}}}}]}}]},"status":{"loadBalancer":{}}}
+
+        '
+    headers:
+      Audit-Id:
+      - 92f33785-f32c-4a35-815f-7bb9be011eb3
+      Cache-Control:
+      - no-cache, private
+      Content-Length:
+      - '711'
+      Content-Type:
+      - application/json
+      Date:
+      - Fri, 16 Dec 2022 22:54:49 GMT
+      X-Kubernetes-Pf-Flowschema-Uid:
+      - dc88b27f-530c-4740-a7e6-6a11c5ccac33
+      X-Kubernetes-Pf-Prioritylevel-Uid:
+      - fa12438f-1f09-4c07-b6d3-de44750fcfe0
+    status:
+      code: 201
+      message: Created
+version: 1

@@ -1,0 +1,146 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+      User-Agent:
+      - OpenAPI-Generator/25.3.0/python
+      authorization:
+      - Bearer 5b85323e875789c07df531b7c6ec9094d2bc504d28cbf8292c65c4353c2cdfb57b4463f14c75dcbd691e67e5684b2c2318a60191b34d3623b08106fc4f3b3f47
+    method: DELETE
+    uri: https://cobrowser-aks-354ec493.hcp.eastus.azmk8s.io/apis/networking.k8s.io/v1/namespaces/integration-tests-kresource-creation/ingresses/integration-test-nginx-ingress
+  response:
+    body:
+      string: '{"kind":"Status","apiVersion":"v1","metadata":{},"status":"Success","details":{"name":"integration-test-nginx-ingress","group":"networking.k8s.io","kind":"ingresses","uid":"ea9cf7d2-81ee-4df0-b06c-16198c708f76"}}
+
+        '
+    headers:
+      Audit-Id:
+      - c5beb749-140d-4df1-bf26-336d841485f5
+      Cache-Control:
+      - no-cache, private
+      Content-Length:
+      - '213'
+      Content-Type:
+      - application/json
+      Date:
+      - Fri, 16 Dec 2022 22:54:50 GMT
+      X-Kubernetes-Pf-Flowschema-Uid:
+      - dc88b27f-530c-4740-a7e6-6a11c5ccac33
+      X-Kubernetes-Pf-Prioritylevel-Uid:
+      - fa12438f-1f09-4c07-b6d3-de44750fcfe0
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+      User-Agent:
+      - OpenAPI-Generator/25.3.0/python
+      authorization:
+      - Bearer 5b85323e875789c07df531b7c6ec9094d2bc504d28cbf8292c65c4353c2cdfb57b4463f14c75dcbd691e67e5684b2c2318a60191b34d3623b08106fc4f3b3f47
+    method: DELETE
+    uri: https://cobrowser-aks-354ec493.hcp.eastus.azmk8s.io/api/v1/namespaces/integration-tests-kresource-creation/services/integration-test-nginx-svc
+  response:
+    body:
+      string: '{"kind":"Service","apiVersion":"v1","metadata":{"name":"integration-test-nginx-svc","namespace":"integration-tests-kresource-creation","uid":"7d263210-cd3c-4439-86f5-85374f7cf0ca","resourceVersion":"1149138","creationTimestamp":"2022-12-16T22:54:48Z","managedFields":[{"manager":"OpenAPI-Generator","operation":"Update","apiVersion":"v1","time":"2022-12-16T22:54:48Z","fieldsType":"FieldsV1","fieldsV1":{"f:spec":{"f:externalTrafficPolicy":{},"f:internalTrafficPolicy":{},"f:ports":{".":{},"k:{\"port\":80,\"protocol\":\"TCP\"}":{".":{},"f:name":{},"f:nodePort":{},"f:port":{},"f:protocol":{},"f:targetPort":{}}},"f:selector":{},"f:sessionAffinity":{},"f:type":{}}}}]},"spec":{"ports":[{"name":"http","protocol":"TCP","port":80,"targetPort":80,"nodePort":30080}],"selector":{"app":"kkintegration-test-nginx"},"clusterIP":"10.0.131.126","clusterIPs":["10.0.131.126"],"type":"NodePort","sessionAffinity":"None","externalTrafficPolicy":"Cluster","ipFamilies":["IPv4"],"ipFamilyPolicy":"SingleStack","internalTrafficPolicy":"Cluster"},"status":{"loadBalancer":{}}}
+
+        '
+    headers:
+      Audit-Id:
+      - cd041e45-90f1-4529-9bf5-b8ce38b8b931
+      Cache-Control:
+      - no-cache, private
+      Content-Length:
+      - '1061'
+      Content-Type:
+      - application/json
+      Date:
+      - Fri, 16 Dec 2022 22:54:50 GMT
+      X-Kubernetes-Pf-Flowschema-Uid:
+      - dc88b27f-530c-4740-a7e6-6a11c5ccac33
+      X-Kubernetes-Pf-Prioritylevel-Uid:
+      - fa12438f-1f09-4c07-b6d3-de44750fcfe0
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+      User-Agent:
+      - OpenAPI-Generator/25.3.0/python
+      authorization:
+      - Bearer 5b85323e875789c07df531b7c6ec9094d2bc504d28cbf8292c65c4353c2cdfb57b4463f14c75dcbd691e67e5684b2c2318a60191b34d3623b08106fc4f3b3f47
+    method: DELETE
+    uri: https://cobrowser-aks-354ec493.hcp.eastus.azmk8s.io/api/v1/namespaces/integration-tests-kresource-creation/pods/integration-test-nginx
+  response:
+    body:
+      string: '{"kind":"Pod","apiVersion":"v1","metadata":{"name":"integration-test-nginx","namespace":"integration-tests-kresource-creation","uid":"41615358-2962-46c4-9811-11cb77bd8fe6","resourceVersion":"1149159","creationTimestamp":"2022-12-16T22:54:48Z","deletionTimestamp":"2022-12-16T22:55:21Z","deletionGracePeriodSeconds":30,"managedFields":[{"manager":"OpenAPI-Generator","operation":"Update","apiVersion":"v1","time":"2022-12-16T22:54:48Z","fieldsType":"FieldsV1","fieldsV1":{"f:spec":{"f:containers":{"k:{\"name\":\"integration-test-nginx\"}":{".":{},"f:image":{},"f:imagePullPolicy":{},"f:name":{},"f:ports":{".":{},"k:{\"containerPort\":80,\"protocol\":\"TCP\"}":{".":{},"f:containerPort":{},"f:protocol":{}}},"f:resources":{},"f:terminationMessagePath":{},"f:terminationMessagePolicy":{}}},"f:dnsPolicy":{},"f:enableServiceLinks":{},"f:restartPolicy":{},"f:schedulerName":{},"f:securityContext":{},"f:terminationGracePeriodSeconds":{}}}},{"manager":"kubelet","operation":"Update","apiVersion":"v1","time":"2022-12-16T22:54:49Z","fieldsType":"FieldsV1","fieldsV1":{"f:status":{"f:conditions":{"k:{\"type\":\"ContainersReady\"}":{".":{},"f:lastProbeTime":{},"f:lastTransitionTime":{},"f:status":{},"f:type":{}},"k:{\"type\":\"Initialized\"}":{".":{},"f:lastProbeTime":{},"f:lastTransitionTime":{},"f:status":{},"f:type":{}},"k:{\"type\":\"Ready\"}":{".":{},"f:lastProbeTime":{},"f:lastTransitionTime":{},"f:status":{},"f:type":{}}},"f:containerStatuses":{},"f:hostIP":{},"f:phase":{},"f:podIP":{},"f:podIPs":{".":{},"k:{\"ip\":\"10.244.0.51\"}":{".":{},"f:ip":{}}},"f:startTime":{}}},"subresource":"status"}]},"spec":{"volumes":[{"name":"kube-api-access-cfhj4","projected":{"sources":[{"serviceAccountToken":{"expirationSeconds":3607,"path":"token"}},{"configMap":{"name":"kube-root-ca.crt","items":[{"key":"ca.crt","path":"ca.crt"}]}},{"downwardAPI":{"items":[{"path":"namespace","fieldRef":{"apiVersion":"v1","fieldPath":"metadata.namespace"}}]}}],"defaultMode":420}}],"containers":[{"name":"integration-test-nginx","image":"nginx:1.17.0","ports":[{"containerPort":80,"protocol":"TCP"}],"resources":{},"volumeMounts":[{"name":"kube-api-access-cfhj4","readOnly":true,"mountPath":"/var/run/secrets/kubernetes.io/serviceaccount"}],"terminationMessagePath":"/dev/termination-log","terminationMessagePolicy":"File","imagePullPolicy":"IfNotPresent"}],"restartPolicy":"Always","terminationGracePeriodSeconds":30,"dnsPolicy":"ClusterFirst","serviceAccountName":"default","serviceAccount":"default","nodeName":"aks-default-58967249-vmss000000","securityContext":{},"schedulerName":"default-scheduler","tolerations":[{"key":"node.kubernetes.io/not-ready","operator":"Exists","effect":"NoExecute","tolerationSeconds":300},{"key":"node.kubernetes.io/unreachable","operator":"Exists","effect":"NoExecute","tolerationSeconds":300}],"priority":0,"enableServiceLinks":true,"preemptionPolicy":"PreemptLowerPriority"},"status":{"phase":"Running","conditions":[{"type":"Initialized","status":"True","lastProbeTime":null,"lastTransitionTime":"2022-12-16T22:54:48Z"},{"type":"Ready","status":"True","lastProbeTime":null,"lastTransitionTime":"2022-12-16T22:54:49Z"},{"type":"ContainersReady","status":"True","lastProbeTime":null,"lastTransitionTime":"2022-12-16T22:54:49Z"},{"type":"PodScheduled","status":"True","lastProbeTime":null,"lastTransitionTime":"2022-12-16T22:54:48Z"}],"hostIP":"10.224.0.4","podIP":"10.244.0.51","podIPs":[{"ip":"10.244.0.51"}],"startTime":"2022-12-16T22:54:48Z","containerStatuses":[{"name":"integration-test-nginx","state":{"running":{"startedAt":"2022-12-16T22:54:48Z"}},"lastState":{},"ready":true,"restartCount":0,"image":"docker.io/library/nginx:1.17.0","imageID":"docker.io/library/nginx@sha256:bdbf36b7f1f77ffe7bd2a32e59235dff6ecf131e3b6b5b96061c652f30685f3a","containerID":"containerd://2cfaedb396b68566ad2d059f20167575ac567eb2e48665ec5e231bc7586f7d10","started":true}],"qosClass":"BestEffort"}}
+
+        '
+    headers:
+      Audit-Id:
+      - 93d6a26f-5505-4187-ad99-b731e47d075b
+      Cache-Control:
+      - no-cache, private
+      Content-Type:
+      - application/json
+      Date:
+      - Fri, 16 Dec 2022 22:54:51 GMT
+      Transfer-Encoding:
+      - chunked
+      X-Kubernetes-Pf-Flowschema-Uid:
+      - dc88b27f-530c-4740-a7e6-6a11c5ccac33
+      X-Kubernetes-Pf-Prioritylevel-Uid:
+      - fa12438f-1f09-4c07-b6d3-de44750fcfe0
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+      User-Agent:
+      - OpenAPI-Generator/25.3.0/python
+      authorization:
+      - Bearer 5b85323e875789c07df531b7c6ec9094d2bc504d28cbf8292c65c4353c2cdfb57b4463f14c75dcbd691e67e5684b2c2318a60191b34d3623b08106fc4f3b3f47
+    method: DELETE
+    uri: https://cobrowser-aks-354ec493.hcp.eastus.azmk8s.io/api/v1/namespaces/integration-tests-kresource-creation
+  response:
+    body:
+      string: '{"kind":"Namespace","apiVersion":"v1","metadata":{"name":"integration-tests-kresource-creation","uid":"098beb45-e29f-4a3f-a781-fd96c831c012","resourceVersion":"1149160","creationTimestamp":"2022-12-16T22:54:47Z","deletionTimestamp":"2022-12-16T22:54:51Z","labels":{"kubernetes.io/metadata.name":"integration-tests-kresource-creation"},"managedFields":[{"manager":"OpenAPI-Generator","operation":"Update","apiVersion":"v1","time":"2022-12-16T22:54:47Z","fieldsType":"FieldsV1","fieldsV1":{"f:metadata":{"f:labels":{".":{},"f:kubernetes.io/metadata.name":{}}}}}]},"spec":{"finalizers":["kubernetes"]},"status":{"phase":"Terminating"}}
+
+        '
+    headers:
+      Audit-Id:
+      - 8cad3482-018a-437d-a64c-ed1c6a868bfa
+      Cache-Control:
+      - no-cache, private
+      Content-Length:
+      - '633'
+      Content-Type:
+      - application/json
+      Date:
+      - Fri, 16 Dec 2022 22:54:51 GMT
+      X-Kubernetes-Pf-Flowschema-Uid:
+      - dc88b27f-530c-4740-a7e6-6a11c5ccac33
+      X-Kubernetes-Pf-Prioritylevel-Uid:
+      - fa12438f-1f09-4c07-b6d3-de44750fcfe0
+    status:
+      code: 200
+      message: OK
+version: 1

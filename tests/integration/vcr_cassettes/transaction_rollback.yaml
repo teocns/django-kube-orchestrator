@@ -1,0 +1,93 @@
+interactions:
+- request:
+    body: '{"metadata": {"name": "test-12**18273 a ___ `transaction"}}'
+    headers:
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+      User-Agent:
+      - OpenAPI-Generator/25.3.0/python
+      authorization:
+      - Bearer 5b85323e875789c07df531b7c6ec9094d2bc504d28cbf8292c65c4353c2cdfb57b4463f14c75dcbd691e67e5684b2c2318a60191b34d3623b08106fc4f3b3f47
+    method: POST
+    uri: https://cobrowser-aks-354ec493.hcp.eastus.azmk8s.io/api/v1/namespaces
+  response:
+    body:
+      string: '{"kind":"Status","apiVersion":"v1","metadata":{},"status":"Failure","message":"Namespace
+        \"test-12**18273 a ___ `transaction\" is invalid: [metadata.name: Invalid
+        value: \"test-12**18273 a ___ `transaction\": a lowercase RFC 1123 label must
+        consist of lower case alphanumeric characters or ''-'', and must start and
+        end with an alphanumeric character (e.g. ''my-name'',  or ''123-abc'', regex
+        used for validation is ''[a-z0-9]([-a-z0-9]*[a-z0-9])?''), metadata.labels:
+        Invalid value: \"test-12**18273 a ___ `transaction\": a valid label must be
+        an empty string or consist of alphanumeric characters, ''-'', ''_'' or ''.'',
+        and must start and end with an alphanumeric character (e.g. ''MyValue'',  or
+        ''my_value'',  or ''12345'', regex used for validation is ''(([A-Za-z0-9][-A-Za-z0-9_.]*)?[A-Za-z0-9])?'')]","reason":"Invalid","details":{"name":"test-12**18273
+        a ___ `transaction","kind":"Namespace","causes":[{"reason":"FieldValueInvalid","message":"Invalid
+        value: \"test-12**18273 a ___ `transaction\": a lowercase RFC 1123 label must
+        consist of lower case alphanumeric characters or ''-'', and must start and
+        end with an alphanumeric character (e.g. ''my-name'',  or ''123-abc'', regex
+        used for validation is ''[a-z0-9]([-a-z0-9]*[a-z0-9])?'')","field":"metadata.name"},{"reason":"FieldValueInvalid","message":"Invalid
+        value: \"test-12**18273 a ___ `transaction\": a valid label must be an empty
+        string or consist of alphanumeric characters, ''-'', ''_'' or ''.'', and must
+        start and end with an alphanumeric character (e.g. ''MyValue'',  or ''my_value'',  or
+        ''12345'', regex used for validation is ''(([A-Za-z0-9][-A-Za-z0-9_.]*)?[A-Za-z0-9])?'')","field":"metadata.labels"}]},"code":422}
+
+        '
+    headers:
+      Audit-Id:
+      - e4e2ff52-92f9-4cfd-995c-dbdc0bca50ca
+      Cache-Control:
+      - no-cache, private
+      Content-Length:
+      - '1651'
+      Content-Type:
+      - application/json
+      Date:
+      - Fri, 16 Dec 2022 23:21:17 GMT
+      X-Kubernetes-Pf-Flowschema-Uid:
+      - dc88b27f-530c-4740-a7e6-6a11c5ccac33
+      X-Kubernetes-Pf-Prioritylevel-Uid:
+      - fa12438f-1f09-4c07-b6d3-de44750fcfe0
+    status:
+      code: 422
+      message: Unprocessable Entity
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+      User-Agent:
+      - OpenAPI-Generator/25.3.0/python
+      authorization:
+      - Bearer 5b85323e875789c07df531b7c6ec9094d2bc504d28cbf8292c65c4353c2cdfb57b4463f14c75dcbd691e67e5684b2c2318a60191b34d3623b08106fc4f3b3f47
+    method: GET
+    uri: https://cobrowser-aks-354ec493.hcp.eastus.azmk8s.io/api/v1/namespaces/test-transaction-3
+  response:
+    body:
+      string: '{"kind":"Status","apiVersion":"v1","metadata":{},"status":"Failure","message":"namespaces
+        \"test-transaction-3\" not found","reason":"NotFound","details":{"name":"test-transaction-3","kind":"namespaces"},"code":404}
+
+        '
+    headers:
+      Audit-Id:
+      - f3aee79e-8f6b-4867-9f2b-dd93888b3bc1
+      Cache-Control:
+      - no-cache, private
+      Content-Length:
+      - '216'
+      Content-Type:
+      - application/json
+      Date:
+      - Fri, 16 Dec 2022 23:21:17 GMT
+      X-Kubernetes-Pf-Flowschema-Uid:
+      - dc88b27f-530c-4740-a7e6-6a11c5ccac33
+      X-Kubernetes-Pf-Prioritylevel-Uid:
+      - fa12438f-1f09-4c07-b6d3-de44750fcfe0
+    status:
+      code: 404
+      message: Not Found
+version: 1

@@ -1,0 +1,7 @@
+
+
+
+# class AppModel:
+
+
+#     pod: KubernetesResource

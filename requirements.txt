@@ -1,0 +1,12 @@
+django
+mysqlclient
+djangorestframework
+django-lifecycle
+django-extensions
+ipython
+pytest
+vcrpy
+kubernetes
+django-picklefield
+jsonpatch
+redis

@@ -1,0 +1,227 @@
+{
+    "apiVersion": "v1",
+    "kind": "Pod",
+    "metadata": {
+        "creationTimestamp": "2022-12-18T20:43:19Z",
+        "labels": {
+            "app": "cobrowser",
+            "pod": "test-pod"
+        },
+        "name": "test-pod",
+        "namespace": "asd",
+        "resourceVersion": "1852326",
+        "uid": "c04f1636-87dd-4d27-92f9-b80ce84534c4"
+    },
+    "spec": {
+        "containers": [
+            {
+                "env": [
+                    {
+                        "name": "NEKO_SCREEN",
+                        "value": "1280x720@30"
+                    },
+                    {
+                        "name": "NEKO_PASSWORD",
+                        "value": "neko"
+                    },
+                    {
+                        "name": "NEKO_PASSWORD_ADMIN",
+                        "value": "admin"
+                    },
+                    {
+                        "name": "NEKO_EPR",
+                        "value": "62001-62005"
+                    },
+                    {
+                        "name": "NEKO_ICELITE",
+                        "value": "false"
+                    },
+                    {
+                        "name": "NEKO_DEBUG",
+                        "value": "1"
+                    },
+                    {
+                        "name": "NEKO_NAT1TO1",
+                        "valueFrom": {
+                            "fieldRef": {
+                                "apiVersion": "v1",
+                                "fieldPath": "status.podIP"
+                            }
+                        }
+                    },
+                    {
+                        "name": "NEKO_ICESERVERS",
+                        "value": "[{\"urls\": [\"turn:20.88.189.208:3478?transport=udp\", \"stun:20.88.189.208:3478\"], \"username\": \"user-1\", \"credential\": \"pass-1\",\"iceTransportPolicy\": \"relay\"}]"
+                    }
+                ],
+                "image": "m1k1o/neko:google-chrome",
+                "imagePullPolicy": "IfNotPresent",
+                "name": "test-pod",
+                "ports": [
+                    {
+                        "containerPort": 8080,
+                        "name": "http",
+                        "protocol": "TCP"
+                    },
+                    {
+                        "containerPort": 62001,
+                        "name": "udp-0",
+                        "protocol": "UDP"
+                    },
+                    {
+                        "containerPort": 62002,
+                        "name": "udp-1",
+                        "protocol": "UDP"
+                    },
+                    {
+                        "containerPort": 62003,
+                        "name": "udp-2",
+                        "protocol": "UDP"
+                    },
+                    {
+                        "containerPort": 62004,
+                        "name": "udp-3",
+                        "protocol": "UDP"
+                    }
+                ],
+                "resources": {},
+                "securityContext": {
+                    "capabilities": {
+                        "add": [
+                            "SYS_ADMIN"
+                        ]
+                    }
+                },
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File",
+                "volumeMounts": [
+                    {
+                        "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                        "name": "kube-api-access-6nxth",
+                        "readOnly": true
+                    }
+                ]
+            }
+        ],
+        "dnsPolicy": "ClusterFirst",
+        "enableServiceLinks": true,
+        "nodeName": "aks-default-58967249-vmss000000",
+        "preemptionPolicy": "PreemptLowerPriority",
+        "priority": 0,
+        "restartPolicy": "Always",
+        "schedulerName": "default-scheduler",
+        "securityContext": {},
+        "serviceAccount": "default",
+        "serviceAccountName": "default",
+        "terminationGracePeriodSeconds": 30,
+        "tolerations": [
+            {
+                "effect": "NoExecute",
+                "key": "node.kubernetes.io/not-ready",
+                "operator": "Exists",
+                "tolerationSeconds": 300
+            },
+            {
+                "effect": "NoExecute",
+                "key": "node.kubernetes.io/unreachable",
+                "operator": "Exists",
+                "tolerationSeconds": 300
+            }
+        ],
+        "volumes": [
+            {
+                "name": "kube-api-access-6nxth",
+                "projected": {
+                    "defaultMode": 420,
+                    "sources": [
+                        {
+                            "serviceAccountToken": {
+                                "expirationSeconds": 3607,
+                                "path": "token"
+                            }
+                        },
+                        {
+                            "configMap": {
+                                "items": [
+                                    {
+                                        "key": "ca.crt",
+                                        "path": "ca.crt"
+                                    }
+                                ],
+                                "name": "kube-root-ca.crt"
+                            }
+                        },
+                        {
+                            "downwardAPI": {
+                                "items": [
+                                    {
+                                        "fieldRef": {
+                                            "apiVersion": "v1",
+                                            "fieldPath": "metadata.namespace"
+                                        },
+                                        "path": "namespace"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "status": {
+        "conditions": [
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2022-12-18T20:43:19Z",
+                "status": "True",
+                "type": "Initialized"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2022-12-18T20:43:20Z",
+                "status": "True",
+                "type": "Ready"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2022-12-18T20:43:20Z",
+                "status": "True",
+                "type": "ContainersReady"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2022-12-18T20:43:19Z",
+                "status": "True",
+                "type": "PodScheduled"
+            }
+        ],
+        "containerStatuses": [
+            {
+                "containerID": "containerd://9f3b88358bb825052dac46011fd2e9d22bda3073d1c036e09b5d0d5af973f8c3",
+                "image": "docker.io/m1k1o/neko:google-chrome",
+                "imageID": "docker.io/m1k1o/neko@sha256:c4f996411058f2abe3d58d243b38fdf506e632502a9b8642cac197d949450a5c",
+                "lastState": {},
+                "name": "test-pod",
+                "ready": true,
+                "restartCount": 0,
+                "started": true,
+                "state": {
+                    "running": {
+                        "startedAt": "2022-12-18T20:43:20Z"
+                    }
+                }
+            }
+        ],
+        "hostIP": "10.224.0.4",
+        "phase": "Running",
+        "podIP": "10.244.0.62",
+        "podIPs": [
+            {
+                "ip": "10.244.0.62"
+            }
+        ],
+        "qosClass": "BestEffort",
+        "startTime": "2022-12-18T20:43:19Z"
+    }
+}

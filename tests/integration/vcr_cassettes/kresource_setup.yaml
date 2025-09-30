@@ -1,0 +1,38 @@
+interactions:
+- request:
+    body: '{"metadata": {"name": "integration-tests-kresource-creation"}}'
+    headers:
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+      User-Agent:
+      - OpenAPI-Generator/25.3.0/python
+      authorization:
+      - Bearer 5b85323e875789c07df531b7c6ec9094d2bc504d28cbf8292c65c4353c2cdfb57b4463f14c75dcbd691e67e5684b2c2318a60191b34d3623b08106fc4f3b3f47
+    method: POST
+    uri: https://cobrowser-aks-354ec493.hcp.eastus.azmk8s.io/api/v1/namespaces
+  response:
+    body:
+      string: '{"kind":"Namespace","apiVersion":"v1","metadata":{"name":"integration-tests-kresource-creation","uid":"098beb45-e29f-4a3f-a781-fd96c831c012","resourceVersion":"1149109","creationTimestamp":"2022-12-16T22:54:47Z","labels":{"kubernetes.io/metadata.name":"integration-tests-kresource-creation"},"managedFields":[{"manager":"OpenAPI-Generator","operation":"Update","apiVersion":"v1","time":"2022-12-16T22:54:47Z","fieldsType":"FieldsV1","fieldsV1":{"f:metadata":{"f:labels":{".":{},"f:kubernetes.io/metadata.name":{}}}}}]},"spec":{"finalizers":["kubernetes"]},"status":{"phase":"Active"}}
+
+        '
+    headers:
+      Audit-Id:
+      - e51c2326-976d-41d5-8043-6155cf607230
+      Cache-Control:
+      - no-cache, private
+      Content-Length:
+      - '585'
+      Content-Type:
+      - application/json
+      Date:
+      - Fri, 16 Dec 2022 22:54:47 GMT
+      X-Kubernetes-Pf-Flowschema-Uid:
+      - dc88b27f-530c-4740-a7e6-6a11c5ccac33
+      X-Kubernetes-Pf-Prioritylevel-Uid:
+      - fa12438f-1f09-4c07-b6d3-de44750fcfe0
+    status:
+      code: 201
+      message: Created
+version: 1
